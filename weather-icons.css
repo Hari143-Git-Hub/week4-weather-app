@@ -1,0 +1,28 @@
+/* ===============================
+   Weather Icons
+================================ */
+
+.weather-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.sunny {
+    color: orange;
+}
+
+.cloudy {
+    color: gray;
+}
+
+.rainy {
+    color: blue;
+}
+
+.snow {
+    color: lightblue;
+}
+
+.storm {
+    color: purple;
+}

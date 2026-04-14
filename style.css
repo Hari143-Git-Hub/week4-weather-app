@@ -1,0 +1,181 @@
+/* ===============================
+   Global Styles
+================================ */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+
+/* ===============================
+   Container
+================================ */
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+}
+
+
+/* ===============================
+   Search Section
+================================ */
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 65%;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #007BFF;
+    color: white;
+}
+
+
+/* ===============================
+   Weather Card
+================================ */
+
+.weather-card {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+.temp {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+
+/* ===============================
+   Forecast Section
+================================ */
+
+#forecastContainer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.forecast-card {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    width: 18%;
+}
+
+
+/* ===============================
+   Utility Classes
+================================ */
+
+.hidden {
+    display: none;
+}
+
+#error {
+    color: red;
+    margin-top: 10px;
+}
+
+#loading {
+    margin-top: 10px;
+}
+/* Animated clouds background */
+
+.clouds{
+position: fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:-1;
+}
+
+.cloud{
+position:absolute;
+background:white;
+border-radius:50%;
+opacity:0.7;
+animation:moveClouds 60s linear infinite;
+}
+
+.cloud::before,
+.cloud::after{
+content:"";
+position:absolute;
+background:white;
+border-radius:50%;
+}
+
+.cloud1{
+width:200px;
+height:60px;
+top:20%;
+left:-200px;
+animation-duration:50s;
+}
+
+.cloud1::before{
+width:100px;
+height:80px;
+top:-40px;
+left:20px;
+}
+
+.cloud1::after{
+width:120px;
+height:90px;
+top:-50px;
+left:80px;
+}
+
+.cloud2{
+width:250px;
+height:70px;
+top:60%;
+left:-250px;
+animation-duration:70s;
+}
+
+.cloud2::before{
+width:120px;
+height:90px;
+top:-40px;
+left:40px;
+}
+
+.cloud2::after{
+width:150px;
+height:100px;
+top:-50px;
+left:120px;
+}
+
+@keyframes moveClouds{
+from{
+transform:translateX(0);
+}
+to{
+transform:translateX(150vw);
+}
+}

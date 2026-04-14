@@ -1,0 +1,47 @@
+/* ===============================
+   Tablet Devices
+================================ */
+
+@media (max-width: 768px) {
+
+.container {
+    width: 90%;
+}
+
+#forecastContainer {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.forecast-card {
+    width: 40%;
+    margin: 5px;
+}
+
+}
+
+
+/* ===============================
+   Mobile Devices
+================================ */
+
+@media (max-width: 480px) {
+
+input {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+button {
+    width: 100%;
+}
+
+#forecastContainer {
+    flex-direction: column;
+}
+
+.forecast-card {
+    width: 100%;
+}
+
+}
